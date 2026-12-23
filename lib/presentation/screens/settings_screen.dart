@@ -332,7 +332,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   style: const TextStyle(fontWeight: FontWeight.bold, color: AppTheme.textPrimary),
                   decoration: const InputDecoration(
                     prefixIcon: Icon(Icons.badge, color: AppTheme.textPrimary),
-                    hintText: "E.g. I1F1A6M5",
+                    hintText: "E.g. A1B2C3D4",
                     filled: true,
                     fillColor: AppTheme.surfaceWhite,
                     enabledBorder: OutlineInputBorder(
@@ -375,7 +375,7 @@ class _SettingsScreenState extends State<SettingsScreen> {
                   style: const TextStyle(fontWeight: FontWeight.bold, color: AppTheme.textPrimary),
                   decoration: const InputDecoration(
                     prefixIcon: Icon(Icons.alternate_email, color: AppTheme.textPrimary),
-                    hintText: "E.g. vitianscdc2027@vitstudent.ac.in",
+                    hintText: "E.g. cdc_sender@example.com",
                     filled: true,
                     fillColor: AppTheme.surfaceWhite,
                     enabledBorder: OutlineInputBorder(

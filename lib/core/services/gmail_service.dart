@@ -28,7 +28,7 @@ class GmailService {
     final List<PlacementUpdate> updates = [];
 
     try {
-      // Build the query: "from:vitianscdc2027@vitstudent.ac.in I1F1A6M5"
+      // Build the query: "from:cdc_sender@example.com A1B2C3D4"
       final String query = 'from:$cdcSender $placementId';
       debugPrint("Searching Gmail with query: '$query'");
 
